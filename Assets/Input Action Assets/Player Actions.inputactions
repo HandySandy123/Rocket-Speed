@@ -1,0 +1,163 @@
+{
+    "version": 1,
+    "name": "Player Actions",
+    "maps": [
+        {
+            "name": "Player Right Controller",
+            "id": "591fae7c-61e3-4457-a867-e786e42f262e",
+            "actions": [
+                {
+                    "name": "RightSwitch",
+                    "type": "Button",
+                    "id": "092f9322-0b0d-4d3a-8b97-c5083a2ad427",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "RightBoost",
+                    "type": "Value",
+                    "id": "dc873d24-6f98-43ad-a6f2-9dcd62c0c09c",
+                    "expectedControlType": "Axis",
+                    "processors": "AxisDeadzone",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "088f0904-0cc2-402b-aea6-6d0fa6c8934d",
+                    "path": "/MetaQuestTouchPlusControllerOpenXR/secondarybutton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightSwitch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "f1e4f73f-4310-4e13-8e77-9be1bcf4ca8e",
+                    "path": "<XRController>{RightHand}/{SecondaryButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightSwitch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9267a682-3ee6-4474-9491-b874ed098f3d",
+                    "path": "<QuestProTouchController>{RightHand}/secondaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightSwitch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "9a953388-36a2-48b8-aa46-e15d274e5c63",
+                    "path": "/MetaQuestTouchPlusControllerOpenXR/triggerpressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightBoost",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "5ddfcbc6-cd8d-4434-b35d-515254963110",
+                    "path": "<XRController>{RightHand}/{TriggerButton}",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightBoost",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a5684a6a-b5ab-4e47-a4ba-ce1a275691cf",
+                    "path": "<QuestTouchPlusController>/trigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightBoost",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "03b1b7c3-847c-4437-a812-d670e34393cb",
+                    "path": "<QuestProTouchController>/trigger",
+                    "interactions": "",
+                    "processors": "AxisDeadzone",
+                    "groups": "",
+                    "action": "RightBoost",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "16792292-f974-414e-9272-c9f72ef30abf",
+                    "path": "/MetaQuestTouchPlusControllerOpenXR1/triggerpressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightBoost",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "2e620855-7e65-48f4-95b3-c236d2e1cf47",
+                    "path": "<XRController>{RightHand}/trigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightBoost",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "Player Right Rocket",
+            "id": "7479e1ad-96a7-4d8d-9401-a2ff41d4f794",
+            "actions": [
+                {
+                    "name": "RightBoost",
+                    "type": "Value",
+                    "id": "88d00cd4-73d7-44c1-ba9a-a058481fe1af",
+                    "expectedControlType": "Axis",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "d0311e1b-e3d5-4996-a871-ac4ed36ad9b6",
+                    "path": "/MetaQuestTouchPlusControllerOpenXR/triggerpressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightBoost",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

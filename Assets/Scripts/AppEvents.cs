@@ -1,23 +1,47 @@
 ﻿using System;
+using UnityEngine;
 
 public class AppEvents
 {
-        public static Action switchAction;
-        public static Action<float> boostAction;
-        public static Action BoostRelease;
+        public static Action rightSwitchAction, leftSwitchAction;
+        public static Action<float> rightBoostAction, leftBoostAction;
+        public static Action rightBoostRelease, leftBoostRelease;
+        public static Action<bool> moveCamera;
 
-        public static void InvokeSwitchAction()
+        public static void InvokeRightSwitchAction()
         {
-                switchAction?.Invoke();
+                rightSwitchAction?.Invoke();
         }
 
-        public static void InvokeBoostAction(float value)
+        public static void InvokeLeftSwitchAction()
         {
-                boostAction?.Invoke(value);
+                leftSwitchAction?.Invoke();
         }
 
-        public static void InvokeBoostRelease()
+        public static void InvokeRightBoostAction(float value)
         {
-                BoostRelease?.Invoke();
+                rightBoostAction?.Invoke(value);
+        }
+
+        public static void InvokeLeftBoostAction(float value)
+        {
+                leftBoostAction?.Invoke(value);
+        }
+
+        public static void InvokeRightBoostRelease()
+        {
+                rightBoostRelease?.Invoke();
+        }
+
+        public static void InvokeLeftBoostRelease()
+        {
+                leftBoostRelease?.Invoke();
+        }
+
+        public static void InvokeMoveCamera(bool value)
+        {
+                var direction = value ? " left " : " right ";
+                Debug.Log("Moving camera to the " + direction);
+                moveCamera?.Invoke(value);
         }
 }

@@ -17,6 +17,6 @@ public class AimCorrector : MonoBehaviour
     {
         Vector3 offset = new Vector3(0,distance,0);
         transform.localPosition = aimDirection + offset;
-        Debug.Log(aimDirection + offset);
+        //Debug.Log(aimDirection + offset);
     }
 }

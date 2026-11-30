@@ -8,6 +8,7 @@ public class GauntletHookMode : GauntletMode
     [SerializeField] private int layerMask = 64;
     
     public GameObject currentHookObject;
+    public float pullStrength;
     private float mindistanceToHookObject;
     
     
@@ -19,14 +20,14 @@ public class GauntletHookMode : GauntletMode
 
     void OnEnable()
     {
-        AppEvents.boostAction += boost;
-        AppEvents.BoostRelease += boostRelease;
+        AppEvents.rightBoostAction += boost;
+        AppEvents.rightBoostRelease += boostRelease;
     }
 
     private void OnDisable()
     {
-        AppEvents.boostAction -= boost;
-        AppEvents.BoostRelease -= boostRelease;
+        AppEvents.rightBoostAction -= boost;
+        AppEvents.rightBoostRelease -= boostRelease;
     }
 
     public override void boostRelease()
@@ -34,7 +35,7 @@ public class GauntletHookMode : GauntletMode
         if (currentHookObject != null)
         {
             Vector3 directionToTarget = (transform.position - currentHookObject.transform.position).normalized;
-            player.transform.position = Vector3.MoveTowards(player.transform.position, currentHookObject.transform.position, Time.deltaTime * 100f);
+            body.AddForce(directionToTarget * -pullStrength, ForceMode.Impulse);
         }
     }
 

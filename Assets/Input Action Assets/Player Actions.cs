@@ -116,28 +116,6 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
             ""bindings"": [
                 {
                     ""name"": """",
-                    ""id"": ""088f0904-0cc2-402b-aea6-6d0fa6c8934d"",
-                    ""path"": ""/MetaQuestTouchPlusControllerOpenXR/secondarybutton"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""RightSwitch"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""f1e4f73f-4310-4e13-8e77-9be1bcf4ca8e"",
-                    ""path"": ""<XRController>{RightHand}/{SecondaryButton}"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""RightSwitch"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
                     ""id"": ""9267a682-3ee6-4474-9491-b874ed098f3d"",
                     ""path"": ""<QuestProTouchController>{RightHand}/secondaryButton"",
                     ""interactions"": """",
@@ -149,8 +127,19 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
                 },
                 {
                     ""name"": """",
-                    ""id"": ""9a953388-36a2-48b8-aa46-e15d274e5c63"",
-                    ""path"": ""/MetaQuestTouchPlusControllerOpenXR/triggerpressed"",
+                    ""id"": ""67f3d718-fcf6-4eb7-ba25-3cb09bc5f386"",
+                    ""path"": ""<QuestTouchPlusController>{RightHand}/secondaryButton"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""RightSwitch"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""65c8d8ed-5a8a-4377-b8b3-6bd1b92bda0a"",
+                    ""path"": ""<QuestTouchPlusController>{RightHand}/trigger"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -160,52 +149,8 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
                 },
                 {
                     ""name"": """",
-                    ""id"": ""5ddfcbc6-cd8d-4434-b35d-515254963110"",
-                    ""path"": ""<XRController>{RightHand}/{TriggerButton}"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""RightBoost"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""a5684a6a-b5ab-4e47-a4ba-ce1a275691cf"",
-                    ""path"": ""<QuestTouchPlusController>/trigger"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""RightBoost"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""03b1b7c3-847c-4437-a812-d670e34393cb"",
-                    ""path"": ""<QuestProTouchController>/trigger"",
-                    ""interactions"": """",
-                    ""processors"": ""AxisDeadzone"",
-                    ""groups"": """",
-                    ""action"": ""RightBoost"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""16792292-f974-414e-9272-c9f72ef30abf"",
-                    ""path"": ""/MetaQuestTouchPlusControllerOpenXR1/triggerpressed"",
-                    ""interactions"": """",
-                    ""processors"": """",
-                    ""groups"": """",
-                    ""action"": ""RightBoost"",
-                    ""isComposite"": false,
-                    ""isPartOfComposite"": false
-                },
-                {
-                    ""name"": """",
-                    ""id"": ""2e620855-7e65-48f4-95b3-c236d2e1cf47"",
-                    ""path"": ""<XRController>{RightHand}/trigger"",
+                    ""id"": ""06fc266b-e371-48a3-ae7c-f1481b79b794"",
+                    ""path"": ""<QuestProTouchController>{RightHand}/trigger"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
@@ -216,13 +161,23 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
             ]
         },
         {
-            ""name"": ""Player Right Rocket"",
-            ""id"": ""7479e1ad-96a7-4d8d-9401-a2ff41d4f794"",
+            ""name"": ""Player Left Controller"",
+            ""id"": ""cc671980-ada4-4855-8a2e-5d7de5f1c0c5"",
             ""actions"": [
                 {
-                    ""name"": ""RightBoost"",
+                    ""name"": ""LeftSwitch"",
+                    ""type"": ""Button"",
+                    ""id"": ""0b58aef2-3e91-43ec-a441-c53dfc850bce"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false,
+                    ""priority"": 0
+                },
+                {
+                    ""name"": ""LeftBoost"",
                     ""type"": ""Value"",
-                    ""id"": ""88d00cd4-73d7-44c1-ba9a-a058481fe1af"",
+                    ""id"": ""ded97510-92a8-494f-a879-7fc930e4c8eb"",
                     ""expectedControlType"": ""Axis"",
                     ""processors"": """",
                     ""interactions"": """",
@@ -233,12 +188,96 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
             ""bindings"": [
                 {
                     ""name"": """",
-                    ""id"": ""d0311e1b-e3d5-4996-a871-ac4ed36ad9b6"",
-                    ""path"": ""/MetaQuestTouchPlusControllerOpenXR/triggerpressed"",
+                    ""id"": ""6ac466d7-e7ff-4492-8968-99503f7c21e4"",
+                    ""path"": ""<QuestProTouchController>{LeftHand}/secondaryButton"",
                     ""interactions"": """",
                     ""processors"": """",
                     ""groups"": """",
-                    ""action"": ""RightBoost"",
+                    ""action"": ""LeftSwitch"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""079409b5-4cc2-4acb-b44f-511b23d25120"",
+                    ""path"": ""<QuestTouchPlusController>{LeftHand}/secondaryButton"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""LeftSwitch"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""adde126f-75c9-479c-889a-b370fdf90645"",
+                    ""path"": ""<QuestProTouchController>{LeftHand}/trigger"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""LeftBoost"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""b2f44fa5-fc2f-430a-9506-6ed837880a0b"",
+                    ""path"": ""<QuestTouchPlusController>{LeftHand}/trigger"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""LeftBoost"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                }
+            ]
+        },
+        {
+            ""name"": ""Camera"",
+            ""id"": ""85ae69f2-60ef-4958-8085-c69a0c63cbf5"",
+            ""actions"": [
+                {
+                    ""name"": ""moveCam"",
+                    ""type"": ""Value"",
+                    ""id"": ""36ccff34-f9af-4076-a91b-9c7702bb276f"",
+                    ""expectedControlType"": ""Vector2"",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": true,
+                    ""priority"": 0
+                }
+            ],
+            ""bindings"": [
+                {
+                    ""name"": """",
+                    ""id"": ""1ca161f7-2c0d-4b41-845a-b1b3e65e60ff"",
+                    ""path"": ""<QuestProTouchController>{RightHand}/thumbstick"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""moveCam"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""edd2124d-bc51-409d-9f5f-e208a4937808"",
+                    ""path"": ""<QuestProTouchController>/thumbstick"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""moveCam"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""a5f480fb-79cc-4a60-8653-e08c9837950b"",
+                    ""path"": ""<XRController>{RightHand}/thumbstick"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""moveCam"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
                 }
@@ -251,15 +290,20 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
         m_PlayerRightController = asset.FindActionMap("Player Right Controller", throwIfNotFound: true);
         m_PlayerRightController_RightSwitch = m_PlayerRightController.FindAction("RightSwitch", throwIfNotFound: true);
         m_PlayerRightController_RightBoost = m_PlayerRightController.FindAction("RightBoost", throwIfNotFound: true);
-        // Player Right Rocket
-        m_PlayerRightRocket = asset.FindActionMap("Player Right Rocket", throwIfNotFound: true);
-        m_PlayerRightRocket_RightBoost = m_PlayerRightRocket.FindAction("RightBoost", throwIfNotFound: true);
+        // Player Left Controller
+        m_PlayerLeftController = asset.FindActionMap("Player Left Controller", throwIfNotFound: true);
+        m_PlayerLeftController_LeftSwitch = m_PlayerLeftController.FindAction("LeftSwitch", throwIfNotFound: true);
+        m_PlayerLeftController_LeftBoost = m_PlayerLeftController.FindAction("LeftBoost", throwIfNotFound: true);
+        // Camera
+        m_Camera = asset.FindActionMap("Camera", throwIfNotFound: true);
+        m_Camera_moveCam = m_Camera.FindAction("moveCam", throwIfNotFound: true);
     }
 
     ~@PlayerActions()
     {
         UnityEngine.Debug.Assert(!m_PlayerRightController.enabled, "This will cause a leak and performance issues, PlayerActions.PlayerRightController.Disable() has not been called.");
-        UnityEngine.Debug.Assert(!m_PlayerRightRocket.enabled, "This will cause a leak and performance issues, PlayerActions.PlayerRightRocket.Disable() has not been called.");
+        UnityEngine.Debug.Assert(!m_PlayerLeftController.enabled, "This will cause a leak and performance issues, PlayerActions.PlayerLeftController.Disable() has not been called.");
+        UnityEngine.Debug.Assert(!m_Camera.enabled, "This will cause a leak and performance issues, PlayerActions.Camera.Disable() has not been called.");
     }
 
     /// <summary>
@@ -439,29 +483,34 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
     /// </summary>
     public PlayerRightControllerActions @PlayerRightController => new PlayerRightControllerActions(this);
 
-    // Player Right Rocket
-    private readonly InputActionMap m_PlayerRightRocket;
-    private List<IPlayerRightRocketActions> m_PlayerRightRocketActionsCallbackInterfaces = new List<IPlayerRightRocketActions>();
-    private readonly InputAction m_PlayerRightRocket_RightBoost;
+    // Player Left Controller
+    private readonly InputActionMap m_PlayerLeftController;
+    private List<IPlayerLeftControllerActions> m_PlayerLeftControllerActionsCallbackInterfaces = new List<IPlayerLeftControllerActions>();
+    private readonly InputAction m_PlayerLeftController_LeftSwitch;
+    private readonly InputAction m_PlayerLeftController_LeftBoost;
     /// <summary>
-    /// Provides access to input actions defined in input action map "Player Right Rocket".
+    /// Provides access to input actions defined in input action map "Player Left Controller".
     /// </summary>
-    public struct PlayerRightRocketActions
+    public struct PlayerLeftControllerActions
     {
         private @PlayerActions m_Wrapper;
 
         /// <summary>
         /// Construct a new instance of the input action map wrapper class.
         /// </summary>
-        public PlayerRightRocketActions(@PlayerActions wrapper) { m_Wrapper = wrapper; }
+        public PlayerLeftControllerActions(@PlayerActions wrapper) { m_Wrapper = wrapper; }
         /// <summary>
-        /// Provides access to the underlying input action "PlayerRightRocket/RightBoost".
+        /// Provides access to the underlying input action "PlayerLeftController/LeftSwitch".
         /// </summary>
-        public InputAction @RightBoost => m_Wrapper.m_PlayerRightRocket_RightBoost;
+        public InputAction @LeftSwitch => m_Wrapper.m_PlayerLeftController_LeftSwitch;
+        /// <summary>
+        /// Provides access to the underlying input action "PlayerLeftController/LeftBoost".
+        /// </summary>
+        public InputAction @LeftBoost => m_Wrapper.m_PlayerLeftController_LeftBoost;
         /// <summary>
         /// Provides access to the underlying input action map instance.
         /// </summary>
-        public InputActionMap Get() { return m_Wrapper.m_PlayerRightRocket; }
+        public InputActionMap Get() { return m_Wrapper.m_PlayerLeftController; }
         /// <inheritdoc cref="UnityEngine.InputSystem.InputActionMap.Enable()" />
         public void Enable() { Get().Enable(); }
         /// <inheritdoc cref="UnityEngine.InputSystem.InputActionMap.Disable()" />
@@ -469,9 +518,9 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
         /// <inheritdoc cref="UnityEngine.InputSystem.InputActionMap.enabled" />
         public bool enabled => Get().enabled;
         /// <summary>
-        /// Implicitly converts an <see ref="PlayerRightRocketActions" /> to an <see ref="InputActionMap" /> instance.
+        /// Implicitly converts an <see ref="PlayerLeftControllerActions" /> to an <see ref="InputActionMap" /> instance.
         /// </summary>
-        public static implicit operator InputActionMap(PlayerRightRocketActions set) { return set.Get(); }
+        public static implicit operator InputActionMap(PlayerLeftControllerActions set) { return set.Get(); }
         /// <summary>
         /// Adds <see cref="InputAction.started"/>, <see cref="InputAction.performed"/> and <see cref="InputAction.canceled"/> callbacks provided via <param cref="instance" /> on all input actions contained in this map.
         /// </summary>
@@ -479,14 +528,17 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
         /// <remarks>
         /// If <paramref name="instance" /> is <c>null</c> or <paramref name="instance"/> have already been added this method does nothing.
         /// </remarks>
-        /// <seealso cref="PlayerRightRocketActions" />
-        public void AddCallbacks(IPlayerRightRocketActions instance)
+        /// <seealso cref="PlayerLeftControllerActions" />
+        public void AddCallbacks(IPlayerLeftControllerActions instance)
         {
-            if (instance == null || m_Wrapper.m_PlayerRightRocketActionsCallbackInterfaces.Contains(instance)) return;
-            m_Wrapper.m_PlayerRightRocketActionsCallbackInterfaces.Add(instance);
-            @RightBoost.started += instance.OnRightBoost;
-            @RightBoost.performed += instance.OnRightBoost;
-            @RightBoost.canceled += instance.OnRightBoost;
+            if (instance == null || m_Wrapper.m_PlayerLeftControllerActionsCallbackInterfaces.Contains(instance)) return;
+            m_Wrapper.m_PlayerLeftControllerActionsCallbackInterfaces.Add(instance);
+            @LeftSwitch.started += instance.OnLeftSwitch;
+            @LeftSwitch.performed += instance.OnLeftSwitch;
+            @LeftSwitch.canceled += instance.OnLeftSwitch;
+            @LeftBoost.started += instance.OnLeftBoost;
+            @LeftBoost.performed += instance.OnLeftBoost;
+            @LeftBoost.canceled += instance.OnLeftBoost;
         }
 
         /// <summary>
@@ -495,21 +547,24 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
         /// <remarks>
         /// Calling this method when <paramref name="instance" /> have not previously been registered has no side-effects.
         /// </remarks>
-        /// <seealso cref="PlayerRightRocketActions" />
-        private void UnregisterCallbacks(IPlayerRightRocketActions instance)
+        /// <seealso cref="PlayerLeftControllerActions" />
+        private void UnregisterCallbacks(IPlayerLeftControllerActions instance)
         {
-            @RightBoost.started -= instance.OnRightBoost;
-            @RightBoost.performed -= instance.OnRightBoost;
-            @RightBoost.canceled -= instance.OnRightBoost;
+            @LeftSwitch.started -= instance.OnLeftSwitch;
+            @LeftSwitch.performed -= instance.OnLeftSwitch;
+            @LeftSwitch.canceled -= instance.OnLeftSwitch;
+            @LeftBoost.started -= instance.OnLeftBoost;
+            @LeftBoost.performed -= instance.OnLeftBoost;
+            @LeftBoost.canceled -= instance.OnLeftBoost;
         }
 
         /// <summary>
-        /// Unregisters <param cref="instance" /> and unregisters all input action callbacks via <see cref="PlayerRightRocketActions.UnregisterCallbacks(IPlayerRightRocketActions)" />.
+        /// Unregisters <param cref="instance" /> and unregisters all input action callbacks via <see cref="PlayerLeftControllerActions.UnregisterCallbacks(IPlayerLeftControllerActions)" />.
         /// </summary>
-        /// <seealso cref="PlayerRightRocketActions.UnregisterCallbacks(IPlayerRightRocketActions)" />
-        public void RemoveCallbacks(IPlayerRightRocketActions instance)
+        /// <seealso cref="PlayerLeftControllerActions.UnregisterCallbacks(IPlayerLeftControllerActions)" />
+        public void RemoveCallbacks(IPlayerLeftControllerActions instance)
         {
-            if (m_Wrapper.m_PlayerRightRocketActionsCallbackInterfaces.Remove(instance))
+            if (m_Wrapper.m_PlayerLeftControllerActionsCallbackInterfaces.Remove(instance))
                 UnregisterCallbacks(instance);
         }
 
@@ -519,21 +574,117 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
         /// <remarks>
         /// If <paramref name="instance" /> is <c>null</c>, calling this method will only unregister all existing callbacks but not register any new callbacks.
         /// </remarks>
-        /// <seealso cref="PlayerRightRocketActions.AddCallbacks(IPlayerRightRocketActions)" />
-        /// <seealso cref="PlayerRightRocketActions.RemoveCallbacks(IPlayerRightRocketActions)" />
-        /// <seealso cref="PlayerRightRocketActions.UnregisterCallbacks(IPlayerRightRocketActions)" />
-        public void SetCallbacks(IPlayerRightRocketActions instance)
+        /// <seealso cref="PlayerLeftControllerActions.AddCallbacks(IPlayerLeftControllerActions)" />
+        /// <seealso cref="PlayerLeftControllerActions.RemoveCallbacks(IPlayerLeftControllerActions)" />
+        /// <seealso cref="PlayerLeftControllerActions.UnregisterCallbacks(IPlayerLeftControllerActions)" />
+        public void SetCallbacks(IPlayerLeftControllerActions instance)
         {
-            foreach (var item in m_Wrapper.m_PlayerRightRocketActionsCallbackInterfaces)
+            foreach (var item in m_Wrapper.m_PlayerLeftControllerActionsCallbackInterfaces)
                 UnregisterCallbacks(item);
-            m_Wrapper.m_PlayerRightRocketActionsCallbackInterfaces.Clear();
+            m_Wrapper.m_PlayerLeftControllerActionsCallbackInterfaces.Clear();
             AddCallbacks(instance);
         }
     }
     /// <summary>
-    /// Provides a new <see cref="PlayerRightRocketActions" /> instance referencing this action map.
+    /// Provides a new <see cref="PlayerLeftControllerActions" /> instance referencing this action map.
     /// </summary>
-    public PlayerRightRocketActions @PlayerRightRocket => new PlayerRightRocketActions(this);
+    public PlayerLeftControllerActions @PlayerLeftController => new PlayerLeftControllerActions(this);
+
+    // Camera
+    private readonly InputActionMap m_Camera;
+    private List<ICameraActions> m_CameraActionsCallbackInterfaces = new List<ICameraActions>();
+    private readonly InputAction m_Camera_moveCam;
+    /// <summary>
+    /// Provides access to input actions defined in input action map "Camera".
+    /// </summary>
+    public struct CameraActions
+    {
+        private @PlayerActions m_Wrapper;
+
+        /// <summary>
+        /// Construct a new instance of the input action map wrapper class.
+        /// </summary>
+        public CameraActions(@PlayerActions wrapper) { m_Wrapper = wrapper; }
+        /// <summary>
+        /// Provides access to the underlying input action "Camera/moveCam".
+        /// </summary>
+        public InputAction @moveCam => m_Wrapper.m_Camera_moveCam;
+        /// <summary>
+        /// Provides access to the underlying input action map instance.
+        /// </summary>
+        public InputActionMap Get() { return m_Wrapper.m_Camera; }
+        /// <inheritdoc cref="UnityEngine.InputSystem.InputActionMap.Enable()" />
+        public void Enable() { Get().Enable(); }
+        /// <inheritdoc cref="UnityEngine.InputSystem.InputActionMap.Disable()" />
+        public void Disable() { Get().Disable(); }
+        /// <inheritdoc cref="UnityEngine.InputSystem.InputActionMap.enabled" />
+        public bool enabled => Get().enabled;
+        /// <summary>
+        /// Implicitly converts an <see ref="CameraActions" /> to an <see ref="InputActionMap" /> instance.
+        /// </summary>
+        public static implicit operator InputActionMap(CameraActions set) { return set.Get(); }
+        /// <summary>
+        /// Adds <see cref="InputAction.started"/>, <see cref="InputAction.performed"/> and <see cref="InputAction.canceled"/> callbacks provided via <param cref="instance" /> on all input actions contained in this map.
+        /// </summary>
+        /// <param name="instance">Callback instance.</param>
+        /// <remarks>
+        /// If <paramref name="instance" /> is <c>null</c> or <paramref name="instance"/> have already been added this method does nothing.
+        /// </remarks>
+        /// <seealso cref="CameraActions" />
+        public void AddCallbacks(ICameraActions instance)
+        {
+            if (instance == null || m_Wrapper.m_CameraActionsCallbackInterfaces.Contains(instance)) return;
+            m_Wrapper.m_CameraActionsCallbackInterfaces.Add(instance);
+            @moveCam.started += instance.OnMoveCam;
+            @moveCam.performed += instance.OnMoveCam;
+            @moveCam.canceled += instance.OnMoveCam;
+        }
+
+        /// <summary>
+        /// Removes <see cref="InputAction.started"/>, <see cref="InputAction.performed"/> and <see cref="InputAction.canceled"/> callbacks provided via <param cref="instance" /> on all input actions contained in this map.
+        /// </summary>
+        /// <remarks>
+        /// Calling this method when <paramref name="instance" /> have not previously been registered has no side-effects.
+        /// </remarks>
+        /// <seealso cref="CameraActions" />
+        private void UnregisterCallbacks(ICameraActions instance)
+        {
+            @moveCam.started -= instance.OnMoveCam;
+            @moveCam.performed -= instance.OnMoveCam;
+            @moveCam.canceled -= instance.OnMoveCam;
+        }
+
+        /// <summary>
+        /// Unregisters <param cref="instance" /> and unregisters all input action callbacks via <see cref="CameraActions.UnregisterCallbacks(ICameraActions)" />.
+        /// </summary>
+        /// <seealso cref="CameraActions.UnregisterCallbacks(ICameraActions)" />
+        public void RemoveCallbacks(ICameraActions instance)
+        {
+            if (m_Wrapper.m_CameraActionsCallbackInterfaces.Remove(instance))
+                UnregisterCallbacks(instance);
+        }
+
+        /// <summary>
+        /// Replaces all existing callback instances and previously registered input action callbacks associated with them with callbacks provided via <param cref="instance" />.
+        /// </summary>
+        /// <remarks>
+        /// If <paramref name="instance" /> is <c>null</c>, calling this method will only unregister all existing callbacks but not register any new callbacks.
+        /// </remarks>
+        /// <seealso cref="CameraActions.AddCallbacks(ICameraActions)" />
+        /// <seealso cref="CameraActions.RemoveCallbacks(ICameraActions)" />
+        /// <seealso cref="CameraActions.UnregisterCallbacks(ICameraActions)" />
+        public void SetCallbacks(ICameraActions instance)
+        {
+            foreach (var item in m_Wrapper.m_CameraActionsCallbackInterfaces)
+                UnregisterCallbacks(item);
+            m_Wrapper.m_CameraActionsCallbackInterfaces.Clear();
+            AddCallbacks(instance);
+        }
+    }
+    /// <summary>
+    /// Provides a new <see cref="CameraActions" /> instance referencing this action map.
+    /// </summary>
+    public CameraActions @Camera => new CameraActions(this);
     /// <summary>
     /// Interface to implement callback methods for all input action callbacks associated with input actions defined by "Player Right Controller" which allows adding and removing callbacks.
     /// </summary>
@@ -557,18 +708,40 @@ public partial class @PlayerActions: IInputActionCollection2, IDisposable
         void OnRightBoost(InputAction.CallbackContext context);
     }
     /// <summary>
-    /// Interface to implement callback methods for all input action callbacks associated with input actions defined by "Player Right Rocket" which allows adding and removing callbacks.
+    /// Interface to implement callback methods for all input action callbacks associated with input actions defined by "Player Left Controller" which allows adding and removing callbacks.
     /// </summary>
-    /// <seealso cref="PlayerRightRocketActions.AddCallbacks(IPlayerRightRocketActions)" />
-    /// <seealso cref="PlayerRightRocketActions.RemoveCallbacks(IPlayerRightRocketActions)" />
-    public interface IPlayerRightRocketActions
+    /// <seealso cref="PlayerLeftControllerActions.AddCallbacks(IPlayerLeftControllerActions)" />
+    /// <seealso cref="PlayerLeftControllerActions.RemoveCallbacks(IPlayerLeftControllerActions)" />
+    public interface IPlayerLeftControllerActions
     {
         /// <summary>
-        /// Method invoked when associated input action "RightBoost" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// Method invoked when associated input action "LeftSwitch" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
         /// </summary>
         /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
-        void OnRightBoost(InputAction.CallbackContext context);
+        void OnLeftSwitch(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "LeftBoost" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnLeftBoost(InputAction.CallbackContext context);
+    }
+    /// <summary>
+    /// Interface to implement callback methods for all input action callbacks associated with input actions defined by "Camera" which allows adding and removing callbacks.
+    /// </summary>
+    /// <seealso cref="CameraActions.AddCallbacks(ICameraActions)" />
+    /// <seealso cref="CameraActions.RemoveCallbacks(ICameraActions)" />
+    public interface ICameraActions
+    {
+        /// <summary>
+        /// Method invoked when associated input action "moveCam" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnMoveCam(InputAction.CallbackContext context);
     }
 }

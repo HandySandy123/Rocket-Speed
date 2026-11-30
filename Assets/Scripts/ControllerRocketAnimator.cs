@@ -5,22 +5,37 @@ using UnityEngine;
 public class ControllerRocketAnimator : MonoBehaviour
 {
     Animator animator;
-    [SerializeField] private bool isRocket;
+    [SerializeField] private bool isRocket, isLeft;
     
 
     private void OnEnable()
     {
-        AppEvents.switchAction += switchMode;
+        if (isLeft)
+        {
+            AppEvents.leftSwitchAction += switchMode;
+        }
+        else
+        {
+            AppEvents.rightSwitchAction += switchMode;
+        }
+        
     }
 
     private void OnDisable()
     {
-        AppEvents.switchAction -= switchMode;
+        if (isLeft)
+        {
+            AppEvents.leftSwitchAction -= switchMode;
+        }
+        else
+        {
+            AppEvents.rightSwitchAction -= switchMode;
+        }
     }
 
     private void Update()
     {
-        isRocket = animator.GetBool("isRocket");
+        isRocket = animator.GetBool("_isRocket");
     }
 
     private void Start()
@@ -31,6 +46,6 @@ public class ControllerRocketAnimator : MonoBehaviour
     public void switchMode()
     {
         Debug.Log("SwitchMode");
-        animator.SetBool("isRocket", !animator.GetBool("isRocket"));
+        animator.SetBool("_isRocket", !animator.GetBool("_isRocket"));
     }
 }

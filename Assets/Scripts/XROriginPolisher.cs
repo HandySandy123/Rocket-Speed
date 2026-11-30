@@ -2,20 +2,17 @@ using UnityEngine;
 
 public class XROriginPolisher : MonoBehaviour
 {
-    CharacterController characterController;
+    private Rigidbody rigidbody;
     [SerializeField]float gravityModifier;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        characterController = GetComponent<CharacterController>();
+        rigidbody = GetComponent<Rigidbody>();
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (!characterController.isGrounded)
-        {
-            characterController.Move(Vector3.up * (gravityModifier * Time.deltaTime));
-        }
+        rigidbody.mass = gravityModifier;
     }
 }

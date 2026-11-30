@@ -6,66 +6,52 @@ using UnityEngine.XR.Interaction.Toolkit.Samples.StarterAssets;
 
 public class GauntletRocketMode : GauntletMode
 {
-    [SerializeField] private float chargeVal = 0, chargeStrength = 2f, maxBoost = 100f, boosterTime = 3;
+    [SerializeField]
+    private float chargeVal = 0, chargeStrength = 2f, maxBoost = 100f, boosterTime = 3, boostIncrease = 2f;
 
     void OnEnable()
     {
-        AppEvents.boostAction += boost;
-        AppEvents.BoostRelease += boostRelease;
+        if (isLeft)
+        {
+            AppEvents.leftBoostAction += boost;
+            AppEvents.leftBoostRelease += boostRelease;
+        }
+        else
+        {
+            AppEvents.rightBoostAction += boost;
+            AppEvents.rightBoostRelease += boostRelease;
+        }
     }
 
     void OnDisable()
     {
-        AppEvents.boostAction -= boost;
-        AppEvents.BoostRelease -= boostRelease;
+        if (isLeft)
+        {
+            AppEvents.leftBoostAction -= boost;
+            AppEvents.leftBoostRelease -= boostRelease;
+        }
+        else
+        {
+            AppEvents.rightBoostAction -= boost;
+            AppEvents.rightBoostRelease -= boostRelease;
+        }
 
-    }
-
-    private void Update()
-    {
-        
     }
 
     public override void boostRelease()
     {
-        var boostTime = boosterTime * boosterTime;
-        var time = Time.time;
-        StartCoroutine(shootForward(boostTime, time));
-        
-
-    }
-
-    private IEnumerator shootForward(float boostTime, float time)
-    {
-        var timeTillStop = time + boostTime;
-        var boosterWeight = 10f;
-        var currentChargeVal = chargeVal;
-        var boostTimeMod = boostTime * currentChargeVal;
-        //Debug.Log("Player will blast for " + boostTime + " seconds");
-        var velocity = this.transform.forward * (boosterWeight * (chargeVal * maxBoost * (Time.deltaTime * boostTimeMod)));
-
-        while (timeTillStop > Time.time)
-        {
-            //Debug.Log("Current Time: " + Time.time);
-            //Debug.Log("Expected Stoptime: " + timeTillStop);
-            //Debug.Log("Moving at a period of " + chargeVal);
-            player.transform.position = Vector3.Lerp(player.transform.position, player.transform.position + velocity, currentChargeVal * Time.deltaTime);
-            yield return null;
-        }
-        //Debug.Log("Player stopped blasting");
+        Debug.Log("boostRelease with " + this.transform.forward * chargeVal);
+        body.AddForce(this.transform.forward * (chargeVal * boostIncrease), ForceMode.Impulse);
         chargeVal = 0f;
     }
-    
-
     
     /*
      * Boost takes in value, which is the normalized value of the pressure exhibited on the trigger button. The harder you press, the faster the charge fills
      */
     protected override void boost(float value)
     {
-        StopAllCoroutines();
         chargeVal = Mathf.Lerp(chargeVal, 1, value * Time.deltaTime * chargeStrength);
-        chargeVal = Mathf.Clamp(chargeVal, 0, 1);
+        //chargeVal = Map(chargeVal, 0f, 0.6f, 0f, 1f);
         if(chargeVal is > 0 and < 1.0f)
         {
             //Debug.Log("Booster is charged by: " + chargeVal);
@@ -74,5 +60,10 @@ public class GauntletRocketMode : GauntletMode
             //Debug.Log("Booster is fully charged");
         }
         
+    }
+
+    public float Map(float value, float from1, float to1, float from2, float to2)
+    {
+        return (value - from1) / (to1 - from1) * (to2 - from2) + from2;
     }
 }

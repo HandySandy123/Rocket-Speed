@@ -11,12 +11,12 @@ public class GauntletModeManager : MonoBehaviour
 
     private void OnEnable()
     {
-        AppEvents.switchAction += setGauntletMode;
+        AppEvents.rightSwitchAction += setGauntletMode;
     }
 
     private void OnDisable()
     {
-        AppEvents.switchAction -= setGauntletMode;
+        AppEvents.rightSwitchAction -= setGauntletMode;
     }
 
     private void Start()

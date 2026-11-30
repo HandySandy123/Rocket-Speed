@@ -30,28 +30,6 @@
             "bindings": [
                 {
                     "name": "",
-                    "id": "088f0904-0cc2-402b-aea6-6d0fa6c8934d",
-                    "path": "/MetaQuestTouchPlusControllerOpenXR/secondarybutton",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "RightSwitch",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "f1e4f73f-4310-4e13-8e77-9be1bcf4ca8e",
-                    "path": "<XRController>{RightHand}/{SecondaryButton}",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "RightSwitch",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
                     "id": "9267a682-3ee6-4474-9491-b874ed098f3d",
                     "path": "<QuestProTouchController>{RightHand}/secondaryButton",
                     "interactions": "",
@@ -63,8 +41,19 @@
                 },
                 {
                     "name": "",
-                    "id": "9a953388-36a2-48b8-aa46-e15d274e5c63",
-                    "path": "/MetaQuestTouchPlusControllerOpenXR/triggerpressed",
+                    "id": "67f3d718-fcf6-4eb7-ba25-3cb09bc5f386",
+                    "path": "<QuestTouchPlusController>{RightHand}/secondaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "RightSwitch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "65c8d8ed-5a8a-4377-b8b3-6bd1b92bda0a",
+                    "path": "<QuestTouchPlusController>{RightHand}/trigger",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -74,52 +63,8 @@
                 },
                 {
                     "name": "",
-                    "id": "5ddfcbc6-cd8d-4434-b35d-515254963110",
-                    "path": "<XRController>{RightHand}/{TriggerButton}",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "RightBoost",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "a5684a6a-b5ab-4e47-a4ba-ce1a275691cf",
-                    "path": "<QuestTouchPlusController>/trigger",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "RightBoost",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "03b1b7c3-847c-4437-a812-d670e34393cb",
-                    "path": "<QuestProTouchController>/trigger",
-                    "interactions": "",
-                    "processors": "AxisDeadzone",
-                    "groups": "",
-                    "action": "RightBoost",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "16792292-f974-414e-9272-c9f72ef30abf",
-                    "path": "/MetaQuestTouchPlusControllerOpenXR1/triggerpressed",
-                    "interactions": "",
-                    "processors": "",
-                    "groups": "",
-                    "action": "RightBoost",
-                    "isComposite": false,
-                    "isPartOfComposite": false
-                },
-                {
-                    "name": "",
-                    "id": "2e620855-7e65-48f4-95b3-c236d2e1cf47",
-                    "path": "<XRController>{RightHand}/trigger",
+                    "id": "06fc266b-e371-48a3-ae7c-f1481b79b794",
+                    "path": "<QuestProTouchController>{RightHand}/trigger",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
@@ -130,13 +75,23 @@
             ]
         },
         {
-            "name": "Player Right Rocket",
-            "id": "7479e1ad-96a7-4d8d-9401-a2ff41d4f794",
+            "name": "Player Left Controller",
+            "id": "cc671980-ada4-4855-8a2e-5d7de5f1c0c5",
             "actions": [
                 {
-                    "name": "RightBoost",
+                    "name": "LeftSwitch",
+                    "type": "Button",
+                    "id": "0b58aef2-3e91-43ec-a441-c53dfc850bce",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "LeftBoost",
                     "type": "Value",
-                    "id": "88d00cd4-73d7-44c1-ba9a-a058481fe1af",
+                    "id": "ded97510-92a8-494f-a879-7fc930e4c8eb",
                     "expectedControlType": "Axis",
                     "processors": "",
                     "interactions": "",
@@ -147,12 +102,96 @@
             "bindings": [
                 {
                     "name": "",
-                    "id": "d0311e1b-e3d5-4996-a871-ac4ed36ad9b6",
-                    "path": "/MetaQuestTouchPlusControllerOpenXR/triggerpressed",
+                    "id": "6ac466d7-e7ff-4492-8968-99503f7c21e4",
+                    "path": "<QuestProTouchController>{LeftHand}/secondaryButton",
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "RightBoost",
+                    "action": "LeftSwitch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "079409b5-4cc2-4acb-b44f-511b23d25120",
+                    "path": "<QuestTouchPlusController>{LeftHand}/secondaryButton",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "LeftSwitch",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "adde126f-75c9-479c-889a-b370fdf90645",
+                    "path": "<QuestProTouchController>{LeftHand}/trigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "LeftBoost",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "b2f44fa5-fc2f-430a-9506-6ed837880a0b",
+                    "path": "<QuestTouchPlusController>{LeftHand}/trigger",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "LeftBoost",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        },
+        {
+            "name": "Camera",
+            "id": "85ae69f2-60ef-4958-8085-c69a0c63cbf5",
+            "actions": [
+                {
+                    "name": "moveCam",
+                    "type": "Value",
+                    "id": "36ccff34-f9af-4076-a91b-9c7702bb276f",
+                    "expectedControlType": "Vector2",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": true,
+                    "priority": 0
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "1ca161f7-2c0d-4b41-845a-b1b3e65e60ff",
+                    "path": "<QuestProTouchController>{RightHand}/thumbstick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "moveCam",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "edd2124d-bc51-409d-9f5f-e208a4937808",
+                    "path": "<QuestProTouchController>/thumbstick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "moveCam",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "a5f480fb-79cc-4a60-8653-e08c9837950b",
+                    "path": "<XRController>{RightHand}/thumbstick",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "moveCam",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }

@@ -6,8 +6,10 @@ public class HolsterColorChanger : MonoBehaviour
     [SerializeField] private GauntletRocketMode rocket; 
     [SerializeField] private GauntletHookMode hook;
 
-    private Material hookMaterial, rocketMaterial;
-    private MeshRenderer meshRenderer;
+    [SerializeField]private Material hookMaterial, rocketMaterial;
+    [SerializeField] private float value; 
+    public MeshRenderer meshRenderer;
+    public bool isLeft;
     
     enum gauntletMode
     {
@@ -17,29 +19,50 @@ public class HolsterColorChanger : MonoBehaviour
 
     private void Start()
     {
-        meshRenderer = GetComponent<MeshRenderer>();
-        meshRenderer.materials[1] = rocketMaterial;
+        hookMaterial.enableInstancing = true;
+        rocketMaterial.enableInstancing = true;
     }
 
     private gauntletMode mode = gauntletMode.Rocket;
 
     private void OnEnable()
     {
-        AppEvents.switchAction += switchMode;
-        AppEvents.boostAction += prepare;
-        AppEvents.BoostRelease += release;
+        meshRenderer = GetComponent<MeshRenderer>();
+        setMaterial(rocketMaterial);
+        if (isLeft)
+        {
+            AppEvents.leftSwitchAction += switchMode;
+            AppEvents.leftBoostAction += prepare;
+            AppEvents.leftBoostRelease += switchMode;
+        }
+        else
+        {
+            AppEvents.rightSwitchAction += switchMode;
+            AppEvents.rightBoostAction += prepare;
+            AppEvents.rightBoostRelease += release;
+        }
     }
 
     private void OnDisable()
     {
-        AppEvents.switchAction -= switchMode;
-        AppEvents.boostAction -= prepare;
-        AppEvents.BoostRelease -= release;
+        if (isLeft)
+        {
+            AppEvents.leftSwitchAction -= switchMode;
+            AppEvents.leftBoostAction -= prepare;
+            AppEvents.leftBoostRelease -= switchMode;
+        }
+        else
+        {
+            AppEvents.rightSwitchAction -= switchMode;
+            AppEvents.rightBoostAction -= prepare;
+            AppEvents.rightBoostRelease -= release;
+        }
     }
 
     private void prepare(float val)
     {
         var mat = meshRenderer.materials[1];
+        value = val;
         switch (mode)
         {
             case gauntletMode.Rocket:
@@ -75,18 +98,25 @@ public class HolsterColorChanger : MonoBehaviour
         }
     }
 
+    private void setMaterial(Material mat)
+    {
+        var mats = meshRenderer.materials;
+        mats[1] = mat;
+        meshRenderer.materials = mats;
+    }
+
     private void switchMode()
     {
         if (mode == gauntletMode.Rocket)
         {
             mode = gauntletMode.Hook;
-            meshRenderer.materials[1] = hookMaterial;
+            setMaterial(hookMaterial);
             
         } 
         else if(mode == gauntletMode.Hook)
         {
             mode = gauntletMode.Rocket;
-            meshRenderer.materials[1] = rocketMaterial;
+            setMaterial(rocketMaterial);
         }
     }
 }

@@ -41,7 +41,7 @@ public class AppEvents
         public static void InvokeMoveCamera(bool value)
         {
                 var direction = value ? " left " : " right ";
-                Debug.Log("Moving camera to the " + direction);
+                //Debug.Log("Moving camera to the " + direction);
                 moveCamera?.Invoke(value);
         }
 }

@@ -6,32 +6,28 @@
   <component name="ChangeListManager">
     <list default="true" id="311f7658-4a6b-4c00-81df-ee65fc757ee1" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/.idea.Rocket speed/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.Rocket speed/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Input Action Assets/Player Actions.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Input Action Assets/Player Actions.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Input Action Assets/Player Actions.inputactions" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Input Action Assets/Player Actions.inputactions" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefab/HandBoosters/Left Booster/LeftRocketBooster.controller" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefab/HandBoosters/Left Booster/LeftRocketBooster.controller.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefab/HandBoosters/Right Booster/Materials/Hook Gauge.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefab/HandBoosters/Right Booster/Materials/Hook Gauge.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefab/HandBoosters/Right Booster/Materials/Rocket Gauge.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefab/HandBoosters/Right Booster/Materials/Rocket Gauge.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefab/HandBoosters/Right Booster/Right Boost Controller.controller" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Prefab/HandBoosters/Right Booster/Right Boost Controller.controller.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Model/Rocket Hand.blend" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Model/Rocket Hand.blend" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Model/Rocket Hand.fbx.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Model/Rocket Hand.fbx.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefab/HandBoosters/Left Booster/Left Controller.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefab/HandBoosters/Left Booster/Left Controller.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefab/HandBoosters/Right Booster/Right Controller.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefab/HandBoosters/Right Booster/Right Controller.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Prefab/Level Design/Hookable Objects/Hookable Objects.shadergraph" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefab/Level Design/Hookable Objects/Hookable Objects.shadergraph" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/Rocket Dev.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/Rocket Dev.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/AimCorrector.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/AimCorrector.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/AppEvents.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/AppEvents.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Controller.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Controller.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/ControllerRocketAnimator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/ControllerRocketAnimator.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/GauntletHookMode.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/GauntletHookMode.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/GauntletMode.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/GauntletMode.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/GauntletModeManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/GauntletModeManager.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/GauntletRocketMode.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/GauntletRocketMode.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/HolsterColorChanger.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/HolsterColorChanger.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/XROriginPolisher.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/XROriginPolisher.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/XRI/Settings/Resources/XRDeviceSimulatorSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/XRI/Settings/Resources/XRDeviceSimulatorSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/DynamicsManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/DynamicsManager.asset" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.probuilder/Settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/Packages/com.unity.probuilder/Settings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DpaMonitoringSettings">
+    <option name="firstShow" value="false" />
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
@@ -49,7 +45,9 @@
   }
 }</component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/Assets/Prefab/HandBoosters/Chain/ChainSpawner.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/HolsterColorChanger.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Printer.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Library/PackageCache/com.unity.xr.interaction.toolkit@c7557c6c9ee4/Runtime/Interaction/Gaze/XRGazeAssistance.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/../../School/Service Dog Trainer/Assets/Script/Controller.cs" root0="SKIP_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/../../School/Service Dog Trainer/Assets/Script/SystemManager.cs" root0="SKIP_HIGHLIGHTING" />
@@ -65,8 +63,10 @@
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
+    &quot;Attach to Unity Editor.Attach to Unity Editor.executor&quot;: &quot;Debug&quot;,
     &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
     &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;XThreadsFramesViewSplitterKey&quot;: &quot;0.45016077&quot;,
     &quot;git-widget-placeholder&quot;: &quot;main&quot;,
     &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
     &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
@@ -135,6 +135,8 @@
       <workItem from="1795619241977" duration="10657000" />
       <workItem from="1795686595655" duration="5214000" />
       <workItem from="1795953929736" duration="19347000" />
+      <workItem from="1796984727684" duration="22082000" />
+      <workItem from="1797068381989" duration="15679000" />
     </task>
     <servers />
   </component>

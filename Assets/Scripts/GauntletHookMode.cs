@@ -1,15 +1,14 @@
-using System;
 using UnityEngine;
-using UnityEngine.XR.Hands.Gestures;
 
 public class GauntletHookMode : GauntletMode
 {
     [SerializeField] private float m_maxDistance;
     [SerializeField] private int layerMask = 64;
+    [SerializeField] private ChainSpawner chainSpawner;
     
     public GameObject currentHookObject;
     public float pullStrength;
-    private float mindistanceToHookObject;
+    private float mindistanceToHookObject;  
     
     
     // Update is called once per frame
@@ -20,14 +19,31 @@ public class GauntletHookMode : GauntletMode
 
     void OnEnable()
     {
-        AppEvents.rightBoostAction += boost;
-        AppEvents.rightBoostRelease += boostRelease;
+        if (isLeft)
+        {
+            AppEvents.leftBoostAction += boost;
+            AppEvents.leftBoostRelease += boostRelease;
+        }
+        else
+        {
+            AppEvents.rightBoostAction += boost;
+            AppEvents.rightBoostRelease += boostRelease;
+        }
+        
     }
 
     private void OnDisable()
     {
-        AppEvents.rightBoostAction -= boost;
-        AppEvents.rightBoostRelease -= boostRelease;
+        if (isLeft)
+        {
+            AppEvents.leftBoostAction -= boost;
+            AppEvents.leftBoostRelease -= boostRelease;
+        }
+        else
+        {
+            AppEvents.rightBoostAction -= boost;
+            AppEvents.rightBoostRelease -= boostRelease;
+        }
     }
 
     public override void boostRelease()
@@ -48,6 +64,7 @@ public class GauntletHookMode : GauntletMode
             //Debug.Log("Hit target: " + hitData.point);
             Debug.DrawRay(transform.position, this.transform.forward * hitData.distance, Color.yellow);
             currentHookObject = hitData.transform.gameObject;
+            chainSpawner.setHookObject(currentHookObject);
         }
         else
         {
